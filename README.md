@@ -47,6 +47,14 @@ Servidor HTTP/1.1 escrito do zero em C11, só com sockets POSIX: arquivos estát
 
 [Repositório](https://github.com/Migi-i/servidor-http-c)
 
+## 🎀 Linguagens mais usadas
+
+<div align="center">
+
+![Linguagens mais usadas](linguagens.svg)
+
+</div>
+
 ## 🪞 O que eu estudo e pratico
 
 - **Front-end:** HTML semântico, CSS moderno, JavaScript no navegador, acessibilidade e design responsivo
